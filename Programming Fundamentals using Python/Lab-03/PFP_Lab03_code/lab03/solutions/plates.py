@@ -11,17 +11,14 @@ def main():
 
 
 def is_valid(s):
-    # Rule 1: 2 to 6 characters
-    if not 2 <= len(s) <= 6:
+    if not 2 <= len(s) <= 6:          # rule 1: 2 to 6 characters
         return False
-    # Rule 2: starts with at least two letters
-    if not s[:2].isalpha():
+    if not s[:2].isalpha():           # rule 2: starts with two letters
         return False
-    # Rule 3: only letters and digits, no spaces or punctuation
-    if not s.isalnum():
+    if not s.isalnum():               # rule 3: letters and digits only
         return False
-    # Rule 4: digits only at the end, and the first digit is not 0
-    for i in range(len(s)):
+    for i in range(len(s)):           # rule 4: digits at the end,
+                                      #   and the first digit not 0
         if s[i].isdigit():
             if s[i] == "0":
                 return False

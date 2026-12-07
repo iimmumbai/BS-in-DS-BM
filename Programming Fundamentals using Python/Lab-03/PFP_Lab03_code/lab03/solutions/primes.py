@@ -3,7 +3,7 @@
 n = int(input("Number: "))
 is_prime = n > 1
 for d in range(2, int(n ** 0.5) + 1):
-    if n % d == 0:              # found a divisor: stop searching
+    if n % d == 0:              # divisor found: stop
         is_prime = False
         break
 
